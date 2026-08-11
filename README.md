@@ -1,7 +1,6 @@
 # 💫 About Me:
 ## Hi, I'm Omer 👋<br><br>🎓CSE Artificial Intelligence and Machine Learning(CSM)  <br>💻 Passionate about Software Development & Problem Solving  <br>☕ Java Developer | 🌐 Learning Web Development | 🤖 Exploring AI  <br><br>I love building projects, experimenting with new technologies, <br>and improving my skills one commit at a time.<br><br>🚀 Current Focus:<br>- Data Structures & Algorithms<br>- Java Development<br>- HTML, CSS & JavaScript<br>- AI-powered applications<br><br>📌 Goal:<br>To create meaningful software that solves real-world problems.
 
-
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/0merrfarooq) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/@omer-farooq) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@syedomerfarooq228) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@OmerFarooqHere) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omerfarooq41986@gmail.com) 
 
